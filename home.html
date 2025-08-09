@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+   body{
+    margin: 0%;
+    }
+    .navbar{
+        display: flex;
+        position: sticky;
+        box-shadow: rgba(0,0,0,0.18) 0px 1px 4px;
+        background-color: #00aaff;
+
+    }
+    .navbar img{
+        padding-left: 19px;
+        padding-top:6px ;
+        padding-bottom: 4px;
+        width: 60px;
+        height: 60px;
+    }
+    .details{
+        width: 100%;
+        text-align:right;
+        padding: 25px;
+        color: black;
+        }
+    .details a{
+        color: black;
+        margin: 10px;
+    }
+    .heading{
+        position: absolute;
+        font-size: 55px;
+        color: rgba(0, 0,0, 0.05);
+        top: 0;
+        bottom: 0;
+        z-index: 0;
+       margin-left: 40%;
+    }
+    .main{
+        margin-left: 50%;
+        margin-right:45% ;
+        margin-top: 6%;
+        margin-bottom: 0%;
+        position: relative;
+        font-size: 20px;
+        z-index: 1;
+    }
+    .About{
+        padding-top: 1%;
+        margin-left: 8%;
+        display: flex;
+        gap: 13%;
+        font-size: 1rem;
+        word-spacing: 0.5pc;
+    }
+    .About img{
+        width: 550px;
+        height: 200px;
+    }
+.heading1{
+        position: absolute;
+        font-size: 55px;
+        color: rgba(0, 0,0, 0.05);
+        top: 52%;
+        bottom: 0;
+        z-index: 0;
+       margin-left: 37%;
+       
+    }
+    .main1{
+        margin-left: 50%;
+        margin-right:45% ;
+        margin-top: 6%;
+        margin-bottom: 0%;
+        position: relative;
+        font-size: 20px;
+        z-index: 1;
+    }
+    .product{
+        display: flex;
+        gap: 50px;
+    }
+    .product img{
+        width: 350px;
+        height: 250px;
+        margin-right: 13%;
+        margin-top: 3%;
+    }
+    .product p{
+        margin-top: 40px;
+        margin-left: 22px;
+        font-size: 1rem;
+        text-align: justify;
+    }
+    .product span{
+        line-height: 1.5;
+        word-spacing: 0.4pc;
+        text-align: justify;
+    }
+    .heading2{
+        position: absolute;
+        font-size: 55px;
+        color: rgba(0, 0,0, 0.05);
+        top: 108%;
+        bottom: 0;
+        z-index: 0;
+       margin-left: 37%;
+       
+    }
+    .main2{
+        margin-left: 49%;
+        margin-right:45% ;
+        margin-top: 6%;
+        margin-bottom: 0%;
+        position: relative;
+        font-size: 20px;
+        z-index: 1;
+    }
+    .heading3{
+        position: absolute;
+        font-size: 55px;
+        color: rgba(0, 0,0, 0.05);
+        top: 158%;
+        bottom: 0;
+        z-index: 0;
+       margin-left: 37%;
+       
+    }
+    .main3{
+        margin-left: 50%;
+        margin-right:45% ;
+        margin-top: 6%;
+        margin-bottom: 0%;
+        position: relative;
+        font-size: 20px;
+        z-index: 1;
+    }
+   .contact1{
+        margin-left:23px ;
+        margin-right: 0%;
+        display: flex;
+        gap: 0%;
+    }
+.contact1 img{
+
+margin-left: 5%;
+width: 712px;
+}
+.contact2{
+    width: 40%;
+}
+.contact2 h{
+    font-size: 2rem;
+    text-decoration: underline;
+}
+   .copyright{
+        background-color:black;
+        color: white;
+        text-align: center;
+        padding:10px;
+   }
+   .button{
+    margin-left: 85%;
+    margin-top: 1%;
+   padding: 10px;
+   border-radius: 20px;
+   background-color: white;
+   color: #00aaff;
+   border: 1px solid #00aaff;
+   }
+   .button:hover{
+    color: white;
+    background-color: #00aaff;
+   }
+   @media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .navbar img {
+        padding: 10px;
+    }
+
+    .details {
+        padding: 10px 0;
+    }
+
+    .details a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .heading,
+    .heading1,
+    .heading2,
+    .heading3 {
+        font-size: 32px;
+        margin-left: 0;
+        text-align: center;
+        position: static;
+    }
+
+    .main,
+    .main1,
+    .main2,
+    .main3 {
+        margin: 0 auto;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    .About,
+    .product,
+    .contact1 {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin-left: 0;
+        margin-right: 0;
+        text-align: center;
+    }
+
+    .About img,
+    .product img,
+    .contact1 img {
+        width: 90%;
+        height: auto;
+    }
+
+    .product p,
+    .About p {
+        padding: 0 10px;
+        font-size: 0.95rem;
+    }
+
+    .button {
+        margin: 15px auto;
+        display: block;
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+
+    .contact2 {
+        width: 90%;
+        padding: 0 10px;
+    }
+
+    .copyright p {
+        font-size: 0.9rem;
+    }
+}
+
+</style>
+<body >
+    <nav class="navbar" id="navbar">
+        <img src="https://kjsystems.in/assets/images/kjlogo1.png" alt="logo">
+       <div class="details"> <a style="text-decoration: none;" href="#Home" id="Home">Home</a>
+        <a style="text-decoration: none;" href="About.html" id="About">About</a>
+        <a style="text-decoration: none;" href="career.html">Career</a>
+        <a style="text-decoration: none;"  href="contact.html">Contact Us</a>
+        </div>
+    </nav>
+   <div class="heading"> <h1>About</h1></div>
+   <div class="main">About</div>
+    <div class="About">
+        <img src="https://kjsystems.in/assets/images/about-section-img.png" alt="">
+        <p><span style="font-weight: 900;">KJ SYSTEMS INDIA PRIVATE LIMITED</span>
+            <br> <br>KJ Systems India Private Limited is a Healthcare product based software Company, was founded in 2008 by Dr. Kumara Prathipati and Dr. Joseph Reddy, with a cumulative 70 years of practicing medicine, with deep domain knowledge and singular focus, they identified many pain points that medical providers have in giving care. 
+            <br><br>To address these pain points and streamline processes across all aspects of the continuum of care with an easy-to-use and affordable technology, they have built a robust, feature rich suite of solution; 'EHR YOUR WAY' to deliver value to the stakeholders of the healthcare industry worldwide.
+            <br><button class="button"  onclick="window.location.href='About.html'">View more</button>
+        </p>
+    </div> 
+    <div>
+           <div class="heading1"> <h1>Product</h1></div>
+   <div class="main1">Product</div>
+
+    </div>
+       <div class="product"> 
+       <p><h style="font-weight: 900;">EHR YOUR WAY</h><br>
+        <span>
+       <br> Ehryourway is an unique, high-end to end and comprehensive software deals with Maintaining the patient health information records of hospitals/Primary health care centers/Mental health/Rehabilitation/ etc...
+       </span>
+<br><button class="button">View more</button></p>
+           <img src="https://kjsystems.in/assets/images/product.png" alt="img">
+        </div>
+       <div class="heading2"> <h1>Career</h1></div>
+   <div class="main2">Career</div>
+    <div class="About">
+        <img style="margin-top: 1.5%;" src="https://kjsystems.in/assets/images/who-we-are.png" alt="">
+        <p style="text-align: justify;"><span style="font-weight: 900;">CAREERS</span>
+            <br><br>Are you looking for more than a job? Do you want to advance your career as you work to create tangible, meaningful, and inclusive impact, both inside and outside the walls of your workplace? Sounds like we’ve got a lot in common. See how KJ Systems can support your professional goals and help you find opportunities based on your strengths while advancing our shared values.
+           <br> <button class="button" onclick="window.location.href='career.html'">View more</button>
+        </p>
+    </div> 
+    <div>
+    <div class="heading3"> <h1>Contact</h1></div>
+   <div class="main3">contact</div>
+   <div class="contact1">
+    <div class="contact2">
+    <h style="font-weight: bold;">Feel free to contact our HR</h> <br><br>
+     <i class="fa-solid fa-envelope"></i>hr@kjsystems.in<br><br>
+            <i class="fa-solid fa-phone"></i> +91 9014756398
+    </div>
+    <div class="img">
+        <img src="https://kjsystems.in/assets/images/contact-header-mobile.png" alt="">
+    </div>
+   </div>
+   <footer class="copyright"><p> KJ Systems (India) Private Limited.™</p>
+   <p >Copyright © 2023 by KJ Systems (India) Private Limited</p></footer>
+</body>
+</html>
+
